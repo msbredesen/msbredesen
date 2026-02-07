@@ -1,8 +1,11 @@
 ## Hi there 👋
 
+I am learning Python programming and AI to use in my profession and to enhance my stock investment skills. 
+- 🤔 I’m looking for help if I can connect Cursor to Github, currently using VS Code 
+
 <!--
 **msbredesen/msbredesen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
+This HTML syntax (e.g. <!--) is keeping the other lines hidden when you toggle to "Preview".
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
